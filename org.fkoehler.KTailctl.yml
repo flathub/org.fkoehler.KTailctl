@@ -57,11 +57,11 @@ modules:
     sources:
       - type: git
         url: https://github.com/f-koehler/KTailctl.git
-        tag: v0.22.4
-        commit: 5b88c15bb48c53434edd10cdb42aea772ab8f936
+        tag: v0.23.0
+        commit: 41d76412f5a70e047edcd2db679a7181cab9fc77
       - type: archive
         url: 
-          https://github.com/f-koehler/KTailctl/releases/download/v0.22.4/ktailctl-wrapper-vendor-v0.22.4.tar.gz
-        sha256: ecf3a6e283c63d961816e8ee864f83eae7ff6fe3328aae402e5f069be8a95a71
+          https://github.com/f-koehler/KTailctl/releases/download/v0.23.0/ktailctl-wrapper-vendor-v0.23.0.tar.gz
+        sha256: 0929fbfa98310c0d535cd0087c39d43cc458d513d021bf2aae7580646db9deff
         strip-components: 0
         dest: src/tailscale/wrapper
